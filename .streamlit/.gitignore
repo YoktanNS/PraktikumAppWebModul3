@@ -1,0 +1,29 @@
+# Python cache
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+modul3_env/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Streamlit cache & logs
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# Jupyter Notebook checkpoints (kalau ada)
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
